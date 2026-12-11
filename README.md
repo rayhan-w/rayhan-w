@@ -25,6 +25,9 @@ CSE student at **BAUST (Bangladesh Army University of Science and Technology), S
 
 | Project | What it is | Stack |
 |---|---|---|
+| [Jawata Mart](https://www.jawatamart.com) | Live e-commerce store — product catalog, group/collection shopping, admin panel, COD orders with zone-based delivery charges | Next.js |
+| [Jawali Telecom BD](https://jawalitelecombd.com) | Live gadget & accessories e-commerce store for the Bangladesh market — catalog, checkout, Meta Pixel + CAPI tracking | Next.js |
+| [NetBondhu](https://netbondhu.com) | Career & citizen service network — job portal, question bank, quiz & wallet, Channel Partner / Agent / school hierarchy across 64 districts | Laravel, MySQL |
 | [Jawaly Bahrain](https://github.com/rayhan-w/jawalibahraien) | Live bilingual (EN/AR) e-commerce store for a Bahrain retailer — admin panel, delivery zones, BenefitPay/COD, GTM + Meta tracking | Next.js, React |
 | [SkyVoyage Frontend](https://github.com/rayhan-w/skyvoyage-frontend) + [Backend](https://github.com/rayhan-w/skyvoyage-backend) | Travel agency platform — flights, hotels, tours, booking flow | Next.js, NestJS, PostgreSQL, Prisma |
 | [Sokher Store](https://github.com/rayhan-w/sokher-store) | Cosmetics-first e-commerce store | Next.js, TypeScript |
